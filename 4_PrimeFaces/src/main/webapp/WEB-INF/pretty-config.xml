@@ -1,0 +1,35 @@
+<pretty-config xmlns="http://ocpsoft.org/prettyfaces/3.3.3" 
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+               xsi:schemaLocation="http://ocpsoft.org/prettyfaces/3.3.3 http://ocpsoft.org/schema/rewrite/pretty-config-3.3.3.xsd">
+
+    <url-mapping id="login">
+        <pattern value="/login" />
+        <view-id value="/login.xhtml" />
+    </url-mapping>
+
+    <url-mapping id="register">
+        <pattern value="/register" />
+        <view-id value="/register.xhtml" />
+    </url-mapping>
+
+    <url-mapping id="dashboard">
+        <pattern value="/dashboard" />
+        <view-id value="/dashboard.xhtml" />
+    </url-mapping>
+
+    <url-mapping id="admin">
+        <pattern value="/admin" />
+        <view-id value="/admin.xhtml" />
+    </url-mapping>
+
+    <url-mapping id="details">
+        <pattern value="/details" />
+        <view-id value="/details.xhtml" />
+    </url-mapping>
+
+    <url-mapping id="index">
+        <pattern value="/index" />
+        <view-id value="/index.xhtml" />
+    </url-mapping>
+
+</pretty-config>

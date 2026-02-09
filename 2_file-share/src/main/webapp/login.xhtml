@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <title>Login - FileShare</title>
+</h:head>
+<h:body>
+    <h2>Access Your Account</h2>
+    <h:messages showDetail="true" showSummary="true" style="color:red;" />
+
+    <h:form>
+        <h:panelGrid columns="2">
+            <h:outputLabel value="Username:" />
+            <h:inputText value="#{sessionBean.inputUser}" required="true" />
+
+            <h:outputLabel value="Password:" />
+            <h:inputSecret value="#{sessionBean.inputPass}" required="true" />
+        </h:panelGrid>
+
+        <h:commandButton value="Login" action="#{sessionBean.login()}" />
+        <h:commandButton value="Create Account" action="#{sessionBean.register()}" />
+        
+        <br/><br/>
+        <h:link outcome="index" value="Back to Home" />
+    </h:form>
+</h:body>
+</html>

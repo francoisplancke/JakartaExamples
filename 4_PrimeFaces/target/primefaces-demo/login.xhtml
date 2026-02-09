@@ -1,0 +1,27 @@
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+                xmlns:h="jakarta.faces.html"
+                xmlns:f="jakarta.faces.core" 
+                xmlns:ui="jakarta.faces.facelets"
+                xmlns:p="http://primefaces.org/ui"
+                template="/WEB-INF/template.xhtml">
+
+    <ui:define name="title">Login - FileShare</ui:define>
+
+    <ui:define name="content">
+        <h2>Access Your Account</h2>
+        <h:form id="loginForm">
+            <h:panelGrid columns="2">
+                <h:outputLabel value="Username:" />
+                <h:inputText id="username" value="#{sessionBean.inputUser}" />
+
+                <h:outputLabel value="Password:" />
+                <h:inputSecret id="password" value="#{sessionBean.inputPass}" />
+            </h:panelGrid>
+
+            <p:commandButton id="loginBtn" value="Login" action="#{sessionBean.login()}" update="growl messages" />            
+            <br/><br/>
+        </h:form>
+        <p:growl id="growl" showDetail="true" severity="info, warn" life="3000" />
+        <p:messages id="messages" showDetail="true" closable="true" severity="error, fatal"> <p:autoUpdate /> </p:messages>
+    </ui:define>
+</ui:composition>

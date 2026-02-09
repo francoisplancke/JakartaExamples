@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"BasicSearchTest","l":"BasicSearchTest()","u":"%3Cinit%3E()","k":"3"},{"p":"<Unnamed>","c":"BasicSearchTest","l":"setUp()"},{"p":"<Unnamed>","c":"BasicSearchTest","l":"simpleSearchAndVerifyTitleTest()"},{"p":"<Unnamed>","c":"BasicSearchTest","l":"tearDown()"}];updateSearchResults();

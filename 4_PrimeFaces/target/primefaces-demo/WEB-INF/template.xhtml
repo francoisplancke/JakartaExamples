@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core"
+      xmlns:ui="jakarta.faces.facelets"
+      xmlns:p="http://primefaces.org/ui">
+
+    <h:head>
+        <title>FileShare - <ui:insert name="title">Default</ui:insert></title>
+        <style>
+            body { margin: 0; font-family: sans-serif; background-color: #f8f9fa; }
+            .content { padding: 20px; }
+        </style>
+    </h:head>
+
+    <h:body>
+        <h:form id="menuForm">
+            <p:menubar>
+                <p:menuitem value="Home" icon="pi pi-home" url="/primefaces-demo/index" />
+
+                <p:menuitem value="Login" icon="pi pi-sign-in" url="/primefaces-demo/login" rendered="#{not sessionBean.loggedIn}" />
+
+                <p:menuitem value="Register" icon="pi pi-user-plus" url="/primefaces-demo/register" rendered="#{not sessionBean.loggedIn}" />
+
+                <p:menuitem value="My Files" icon="pi pi-file" url="/primefaces-demo/dashboard" rendered="#{sessionBean.loggedIn}" />
+                
+                <p:menuitem value="Admin Panel" icon="pi pi-lock" url="/primefaces-demo/admin" rendered="#{sessionBean.loggedIn and sessionBean.user.role eq 'ADMIN'}" />
+
+                <f:facet name="options">
+                    <h:panelGrid columns="2" rendered="#{sessionBean.loggedIn}">
+                        <h:outputText value="Welcome, #{sessionBean.user.username}" style="margin-right:10px" />
+                        <p:commandButton value="Logout" action="#{sessionBean.logout}" icon="pi pi-sign-out" styleClass="ui-button-flat ui-button-plain" />
+                    </h:panelGrid>
+                </f:facet>
+            </p:menubar>
+        </h:form>
+
+        <div class="content">
+            <ui:insert name="content">
+                Default Content (If not overridden)
+            </ui:insert>
+        </div>
+    </h:body>
+</html>

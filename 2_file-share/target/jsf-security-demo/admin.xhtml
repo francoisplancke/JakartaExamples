@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <title>User Administration</title>
+</h:head>
+<h:body>
+    <h2>Admin Control Panel</h2>
+    <h:messages showDetail="true" style="color:blue;" />
+
+    <h:form>
+        <h:dataTable value="#{fileBean.userStatistics}" var="s" border="1">
+            <h:column>
+                <f:facet name="header">Username</f:facet>
+                #{s.name}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Files Owned</f:facet>
+                #{s.fileCount}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Actions</f:facet>
+                <h:commandButton value="Delete User" 
+                                 action="#{fileBean.deleteUser(s.name)}" 
+                                 rendered="#{s.name != 'admin'}"
+                                 onclick="return confirm('Are you sure? This deletes all their files!');" />
+            </h:column>
+        </h:dataTable>
+        <br/>
+        <h:link outcome="dashboard" value="Back to Dashboard" />
+    </h:form>
+
+</h:body>
+</html>

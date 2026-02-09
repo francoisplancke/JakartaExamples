@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html">
+<h:head>
+    <title>FileShare Portal</title>
+</h:head>
+<h:body>
+    <h1>Welcome to FileShare</h1>
+    <h:messages showDetail="true" showSummary="true" style="color:red;" />
+
+    <h:form>
+        <h3>Anonymous Download</h3>
+        File ID: <h:inputText value="#{sessionBean.tempDownloadId}" />
+        <h:commandButton value="Download" action="#{fileBean.findById(sessionBean.tempDownloadId, null)}" />
+        
+        <hr/>
+        <p>Want to manage your own files? 
+           <h:link outcome="login" value="Login or Register here" />
+        </p>
+    </h:form>
+</h:body>
+</html>

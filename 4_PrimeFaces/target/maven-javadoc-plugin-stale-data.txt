@@ -1,0 +1,77 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-classpath
+'C:/Users/franc/.m2/repository/jakarta/platform/jakarta.jakartaee-web-api/10.0.0/jakarta.jakartaee-web-api-10.0.0.jar;C:/Users/franc/.m2/repository/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar;C:/Users/franc/.m2/repository/jakarta/servlet/jsp/jakarta.servlet.jsp-api/3.1.0/jakarta.servlet.jsp-api-3.1.0.jar;C:/Users/franc/.m2/repository/jakarta/el/jakarta.el-api/5.0.1/jakarta.el-api-5.0.1.jar;C:/Users/franc/.m2/repository/jakarta/servlet/jsp/jstl/jakarta.servlet.jsp.jstl-api/3.0.0/jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:/Users/franc/.m2/repository/jakarta/faces/jakarta.faces-api/4.0.1/jakarta.faces-api-4.0.1.jar;C:/Users/franc/.m2/repository/jakarta/ws/rs/jakarta.ws.rs-api/3.1.0/jakarta.ws.rs-api-3.1.0.jar;C:/Users/franc/.m2/repository/jakarta/websocket/jakarta.websocket-api/2.1.0/jakarta.websocket-api-2.1.0.jar;C:/Users/franc/.m2/repository/jakarta/websocket/jakarta.websocket-client-api/2.1.0/jakarta.websocket-client-api-2.1.0.jar;C:/Users/franc/.m2/repository/jakarta/json/jakarta.json-api/2.1.0/jakarta.json-api-2.1.0.jar;C:/Users/franc/.m2/repository/jakarta/json/bind/jakarta.json.bind-api/3.0.0/jakarta.json.bind-api-3.0.0.jar;C:/Users/franc/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar;C:/Users/franc/.m2/repository/jakarta/ejb/jakarta.ejb-api/4.0.1/jakarta.ejb-api-4.0.1.jar;C:/Users/franc/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar;C:/Users/franc/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar;C:/Users/franc/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar;C:/Users/franc/.m2/repository/jakarta/interceptor/jakarta.interceptor-api/2.1.0/jakarta.interceptor-api-2.1.0.jar;C:/Users/franc/.m2/repository/jakarta/enterprise/jakarta.enterprise.cdi-api/4.0.1/jakarta.enterprise.cdi-api-4.0.1.jar;C:/Users/franc/.m2/repository/jakarta/enterprise/jakarta.enterprise.lang-model/4.0.1/jakarta.enterprise.lang-model-4.0.1.jar;C:/Users/franc/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar;C:/Users/franc/.m2/repository/jakarta/authentication/jakarta.authentication-api/3.0.0/jakarta.authentication-api-3.0.0.jar;C:/Users/franc/.m2/repository/jakarta/security/enterprise/jakarta.security.enterprise-api/3.0.0/jakarta.security.enterprise-api-3.0.0.jar;C:/Users/franc/.m2/repository/org/ocpsoft/rewrite/rewrite-config-prettyfaces/10.0.1.Final/rewrite-config-prettyfaces-10.0.1.Final.jar;C:/Users/franc/.m2/repository/org/ocpsoft/rewrite/rewrite-integration-faces/10.0.1.Final/rewrite-integration-faces-10.0.1.Final.jar;C:/Users/franc/.m2/repository/org/ocpsoft/rewrite/rewrite-servlet/10.0.1.Final/rewrite-servlet-10.0.1.Final.jar;C:/Users/franc/.m2/repository/org/primefaces/primefaces/15.0.0/primefaces-15.0.0-jakarta.jar;C:/Users/franc/.m2/repository/commons-fileupload/commons-fileupload/1.5/commons-fileupload-1.5.jar;C:/Users/franc/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'C:/Users/franc/Documents/Alexian/ESIEE/Annee 5/Graphical User Interfaces in Java/4_PrimeFaces/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/franc/Documents/Alexian/ESIEE/Annee 5/Graphical User Interfaces in Java/4_PrimeFaces/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'primefaces-demo 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'primefaces-demo 1.0-SNAPSHOT API'
+com.example.secureapp.beans
+com.example.secureapp.model
+com.example.secureapp.security
+C:\Users\franc\.m2\repository\jakarta\platform\jakarta.jakartaee-web-api\10.0.0\jakarta.jakartaee-web-api-10.0.0.jar = 1766933630122
+C:\Users\franc\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.0.0\jakarta.servlet-api-6.0.0.jar = 1766933630048
+C:\Users\franc\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\3.1.0\jakarta.servlet.jsp-api-3.1.0.jar = 1766933629955
+C:\Users\franc\.m2\repository\jakarta\el\jakarta.el-api\5.0.1\jakarta.el-api-5.0.1.jar = 1766933630030
+C:\Users\franc\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar = 1766933630006
+C:\Users\franc\.m2\repository\jakarta\faces\jakarta.faces-api\4.0.1\jakarta.faces-api-4.0.1.jar = 1766933630124
+C:\Users\franc\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\3.1.0\jakarta.ws.rs-api-3.1.0.jar = 1766933630109
+C:\Users\franc\.m2\repository\jakarta\websocket\jakarta.websocket-api\2.1.0\jakarta.websocket-api-2.1.0.jar = 1766933630120
+C:\Users\franc\.m2\repository\jakarta\websocket\jakarta.websocket-client-api\2.1.0\jakarta.websocket-client-api-2.1.0.jar = 1766933630136
+C:\Users\franc\.m2\repository\jakarta\json\jakarta.json-api\2.1.0\jakarta.json-api-2.1.0.jar = 1766933630166
+C:\Users\franc\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.0\jakarta.json.bind-api-3.0.0.jar = 1766933630161
+C:\Users\franc\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar = 1766933630178
+C:\Users\franc\.m2\repository\jakarta\ejb\jakarta.ejb-api\4.0.1\jakarta.ejb-api-4.0.1.jar = 1766933630169
+C:\Users\franc\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar = 1766933630190
+C:\Users\franc\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar = 1766933630215
+C:\Users\franc\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar = 1766933630212
+C:\Users\franc\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.1.0\jakarta.interceptor-api-2.1.0.jar = 1766933630214
+C:\Users\franc\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.0.1\jakarta.enterprise.cdi-api-4.0.1.jar = 1766933630251
+C:\Users\franc\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.0.1\jakarta.enterprise.lang-model-4.0.1.jar = 1766933630257
+C:\Users\franc\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar = 1766933630270
+C:\Users\franc\.m2\repository\jakarta\authentication\jakarta.authentication-api\3.0.0\jakarta.authentication-api-3.0.0.jar = 1766933630268
+C:\Users\franc\.m2\repository\jakarta\security\enterprise\jakarta.security.enterprise-api\3.0.0\jakarta.security.enterprise-api-3.0.0.jar = 1766933630268
+C:\Users\franc\.m2\repository\org\ocpsoft\rewrite\rewrite-config-prettyfaces\10.0.1.Final\rewrite-config-prettyfaces-10.0.1.Final.jar = 1767466678910
+C:\Users\franc\.m2\repository\org\ocpsoft\rewrite\rewrite-integration-faces\10.0.1.Final\rewrite-integration-faces-10.0.1.Final.jar = 1767466677802
+C:\Users\franc\.m2\repository\org\ocpsoft\rewrite\rewrite-servlet\10.0.1.Final\rewrite-servlet-10.0.1.Final.jar = 1767466871784
+C:\Users\franc\.m2\repository\org\primefaces\primefaces\15.0.0\primefaces-15.0.0-jakarta.jar = 1767477982863
+C:\Users\franc\.m2\repository\commons-fileupload\commons-fileupload\1.5\commons-fileupload-1.5.jar = 1767477982720
+C:\Users\franc\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar = 1766933725587
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\src\main\java = 1767437074633
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\allclasses-index.html = 1768389440107
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\allpackages-index.html = 1768389440111
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\element-list = 1768389439968
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\help-doc.html = 1768389440150
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\index-all.html = 1768389440140
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\index.html = 1768389440084
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\javadoc.bat = 1768389114155
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\member-search-index.js = 1768389440119
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\module-search-index.js = 1768389440113
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\overview-summary.html = 1768389440145
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\overview-tree.html = 1768389440078
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\package-search-index.js = 1768389440115
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\search.html = 1768389440143
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\serialized-form.html = 1768389440012
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\tag-search-index.js = 1768389440121
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\4_PrimeFaces\target\reports\apidocs\type-search-index.js = 1768389440116

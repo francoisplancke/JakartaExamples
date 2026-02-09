@@ -1,0 +1,53 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-classpath
+'C:/Users/franc/.m2/repository/org/hibernate/orm/hibernate-core/6.4.1.Final/hibernate-core-6.4.1.Final.jar;C:/Users/franc/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar;C:/Users/franc/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar;C:/Users/franc/.m2/repository/com/mysql/mysql-connector-j/8.3.0/mysql-connector-j-8.3.0.jar;C:/Users/franc/.m2/repository/com/google/protobuf/protobuf-java/3.25.1/protobuf-java-3.25.1.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'C:/Users/franc/Documents/Alexian/ESIEE/Annee 5/Graphical User Interfaces in Java/3_HibernateExples/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/franc/Documents/Alexian/ESIEE/Annee 5/Graphical User Interfaces in Java/3_HibernateExples/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'hibernate-demo 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'hibernate-demo 1.0-SNAPSHOT API'
+com.example.hibernate
+com.example.hibernate.model
+C:\Users\franc\.m2\repository\org\hibernate\orm\hibernate-core\6.4.1.Final\hibernate-core-6.4.1.Final.jar = 1767798087571
+C:\Users\franc\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar = 1766933630215
+C:\Users\franc\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar = 1766933630190
+C:\Users\franc\.m2\repository\com\mysql\mysql-connector-j\8.3.0\mysql-connector-j-8.3.0.jar = 1767723772458
+C:\Users\franc\.m2\repository\com\google\protobuf\protobuf-java\3.25.1\protobuf-java-3.25.1.jar = 1767723772386
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\src\main\java = 1767733018750
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\allclasses-index.html = 1768388905623
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\allpackages-index.html = 1768388905626
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\element-list = 1768388905488
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\help-doc.html = 1768388905666
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\index-all.html = 1768388905656
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\index.html = 1768388905600
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\javadoc.bat = 1768388790783
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\member-search-index.js = 1768388905634
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\module-search-index.js = 1768388905628
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\overview-summary.html = 1768388905661
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\overview-tree.html = 1768388905596
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\package-search-index.js = 1768388905630
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\search.html = 1768388905658
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\serialized-form.html = 1768388905524
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\tag-search-index.js = 1768388905636
+C:\Users\franc\Documents\Alexian\ESIEE\Annee 5\Graphical User Interfaces in Java\3_HibernateExples\target\reports\apidocs\type-search-index.js = 1768388905632

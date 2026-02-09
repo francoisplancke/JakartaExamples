@@ -1,0 +1,8 @@
+com\example\secureapp\beans\FileBean.class
+com\example\secureapp\security\SecurityConfig.class
+com\example\secureapp\beans\FileBean$DataWrapper.class
+com\example\secureapp\beans\FileBean$UserStats.class
+com\example\secureapp\security\SecurityFilter.class
+com\example\secureapp\beans\SessionBean.class
+com\example\secureapp\model\User.class
+com\example\secureapp\model\SharedFile.class

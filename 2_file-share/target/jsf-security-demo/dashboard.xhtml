@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <title>Your Files</title>
+</h:head>
+<h:body>
+    <h2>Welcome, #{sessionBean.username}</h2>
+    <h:form>
+        <h:commandLink value="Logout" action="#{sessionBean.logout()}" />
+
+        <h3>Your Files</h3>
+        <h:dataTable value="#{fileBean.getFilesForUser(sessionBean.username)}" var="file" border="1">
+            <h:column>
+                <f:facet name="header">Name</f:facet>
+                #{file.name}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Owner</f:facet>
+                #{file.ownerName}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Manage</f:facet>
+                <h:commandButton value="Share/Details" action="#{sessionBean.viewDetails(file)}" />
+            </h:column>
+        </h:dataTable>
+    </h:form>
+
+    <h:form enctype="multipart/form-data">
+        <h3>Upload a new File</h3>
+        <h:inputFile value="#{sessionBean.uploadedFile}" />
+        <h:commandButton value="Upload" action="#{fileBean.handleUpload(sessionBean.uploadedFile, sessionBean.username)}" />
+    </h:form>
+
+    <h:panelGroup rendered="#{sessionBean.username == 'admin'}">
+    <p style="background: #eee; padding: 10px;">
+        <strong>Staff Only:</strong> <h:link outcome="admin" value="Go to User Administration" />
+    </p>
+    </h:panelGroup>
+
+</h:body>
+</html>

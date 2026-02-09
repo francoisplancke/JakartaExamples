@@ -1,0 +1,80 @@
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+                xmlns:h="jakarta.faces.html"
+                xmlns:f="jakarta.faces.core" 
+                xmlns:ui="jakarta.faces.facelets"
+                xmlns:p="http://primefaces.org/ui"
+                template="/WEB-INF/template.xhtml">
+    <ui:define name="title">Dashboard</ui:define>
+
+    <ui:define name="content">
+    <div style="max-width: 900px; margin: 40px auto; padding: 0 20px;">
+        <h2>Your Dashboard</h2>
+
+        <!-- Language Switcher for Testing -->
+        <h:form>
+            <p:panel header="🌍 Test Localization" style="margin-bottom: 20px;">
+                <p:commandButton value="English" action="#{fileBean.switchToEnglish}" 
+                                update="@form uploadForm messages growl"
+                                styleClass="ui-button-success" />
+                <p:commandButton value="Français" action="#{fileBean.switchToFrench}" 
+                                update="@form uploadForm messages growl"
+                                styleClass="ui-button-info" style="margin-left: 10px;" />
+                <p:commandButton value="Deutsch" action="#{fileBean.switchToGerman}" 
+                                update="@form uploadForm messages growl"
+                                styleClass="ui-button-warning" style="margin-left: 10px;" />
+                <p:commandButton value="Čeština" action="#{fileBean.switchToCzech}" 
+                        update="@form uploadForm messages growl"
+                        styleClass="ui-button-help" style="margin-left: 10px;" />                                
+                <p style="margin-top: 10px; color: #666;">
+                    Current locale: <strong>#{fileBean.currentLocale}</strong>
+                </p>
+            </p:panel>
+        </h:form>
+
+        <h:form id="uploadForm" enctype="multipart/form-data" style="margin-bottom: 30px;">
+                <p:card>
+                    <f:facet name="title">Upload a file : </f:facet>
+                    <p:fileUpload listener="#{fileBean.handleFileUpload}"
+                        mode="advanced"
+                        auto="true" 
+                        label="Click to choose" 
+                        uploadLabel="Upload" 
+                        cancelLabel="Cancel"
+                        style="width: 100%"                                
+                        update="messages growl" />
+                </p:card>
+            </h:form>
+            
+            <p:growl id="growl" showDetail="true" severity="info, warn" life="3000" />
+
+            <p:messages id="messages" showDetail="true" closable="true" severity="error, fatal">
+                <p:autoUpdate /> 
+            </p:messages>
+
+            <h:form id="tableForm">
+                <p:dataTable id="fileTable" 
+                            value="#{fileBean.getFilesForUser(sessionBean.username)}" 
+                            var="file"
+                            stripedRows="true" 
+                            size="small"
+                            widgetVar="fileTableWidget"
+                            emptyMessage="You don't have any file in your collection"
+                            styleClass="modern-table">
+
+                    <p:column headerText="Name" sortBy="#{file.name}">
+                        <i class="pi pi-file" style="margin-right: 8px; color: #6c757d;"></i>
+                        <h:outputText value="#{file.name}" />
+                    </p:column>
+
+                    <p:column headerText="Owner" style="width: 150px; text-align: center;">
+                        <p:tag value="#{file.ownerName}" severity="info" rounded="true" />
+                    </p:column>
+
+                    <p:column headerText="Details" style="width: 120px; text-align: center;">
+                        <p:commandButton icon="pi pi-external-link" action="#{sessionBean.viewDetails(file)}" styleClass="ui-button-info ui-button-flat rounded-button" />
+                    </p:column>
+                </p:dataTable>
+            </h:form>
+        </div>
+    </ui:define>
+</ui:composition>

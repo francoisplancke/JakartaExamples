@@ -1,0 +1,64 @@
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+                xmlns:h="jakarta.faces.html"
+                xmlns:f="jakarta.faces.core" 
+                xmlns:ui="jakarta.faces.facelets"
+                xmlns:p="http://primefaces.org/ui"
+                template="/WEB-INF/template.xhtml">
+
+    <ui:define name="title">Administration - FileShare</ui:define>
+
+    <ui:define name="content">
+        <div style="max-width: 900px; margin: 40px auto; padding: 0 20px;">
+            
+            <p:growl id="growl" showDetail="true" severity="info, warn" life="3000" />
+            <p:messages id="messages" showDetail="true" closable="true" severity="error, fatal">
+                <p:autoUpdate />
+            </p:messages>
+
+            <p:card style="margin-bottom: 20px;">
+                <f:facet name="title">
+                    <i class="pi pi-users" style="margin-right: 10px; color: #dc3545;"></i>
+                    Admin Control Panel
+                </f:facet>
+
+                <h:form id="adminForm">
+                    <p:dataTable id="userTable" 
+                                 value="#{fileBean.userStatistics}" 
+                                 var="s" 
+                                 stripedRows="true" 
+                                 size="small"
+                                 emptyMessage="No users found.">
+
+                        <p:column headerText="Username" sortBy="#{s.name}">
+                            <h:outputText value="#{s.name}" style="font-weight: bold" />
+                            <p:tag value="Admin" severity="warning" rendered="#{s.name == 'admin'}" style="margin-left: 10px; font-size: 10px;"/>
+                        </p:column>
+
+                        <p:column headerText="Files Owned" style="text-align: center; width: 150px;">
+                            <p:badge value="#{s.fileCount}" severity="info" />
+                        </p:column>
+
+                        <p:column headerText="Actions" style="text-align: center; width: 150px;">
+                            <p:commandButton icon="pi pi-trash" 
+                                             value="Delete"
+                                             action="#{fileBean.deleteUser(s.name)}" 
+                                             rendered="#{s.name != 'admin'}"
+                                             update=":adminForm:userTable :growl"
+                                             styleClass="ui-button-danger ui-button-flat">
+                                <p:confirm header="Confirmation" 
+                                           message="Are you sure? This will permanently delete user '#{s.name}' and all their files!" 
+                                           icon="pi pi-exclamation-triangle" />
+                            </p:commandButton>
+                        </p:column>
+                    </p:dataTable>
+                </h:form>
+            </p:card>
+        </div>
+
+        <p:confirmDialog global="true" showEffect="fade" hideEffect="fade" responsive="true" width="350">
+            <p:commandButton value="No" type="button" styleClass="ui-confirmdialog-no ui-button-flat"/>
+            <p:commandButton value="Yes, Delete" type="button" styleClass="ui-confirmdialog-yes ui-button-danger" />
+        </p:confirmDialog>
+
+    </ui:define>
+</ui:composition>

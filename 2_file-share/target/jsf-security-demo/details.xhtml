@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:ui="jakarta.faces.facelets">
+<h:head>
+    <title>File Sharing</title>
+</h:head>
+<h:body>
+    <h2>File: #{sessionBean.selectedFile.name}</h2>
+    <p>Share this ID for anonymous download: <strong>#{sessionBean.selectedFile.id}</strong></p>
+
+    <h3>Currently Shared With:</h3>
+    <ul>
+        <ui:repeat value="#{sessionBean.selectedFile.sharedWith}" var="sharedUser">
+            <li>#{sharedUser}</li>
+        </ui:repeat>
+    </ul>
+
+    <h:form>
+        <h:commandButton value="Download This File" 
+                         action="#{fileBean.download(sessionBean.selectedFile, sessionBean.username)}" 
+                         style="padding: 10px; background-color: #4CAF50; color: white;"/>
+        
+        <br/><br/>
+    </h:form>
+
+    <h:form>
+        Share with username: <h:inputText value="#{targetUser}" />
+        <h:commandButton value="Share" action="#{sessionBean.selectedFile.sharedWith.add(targetUser)}" />
+        <br/><br/>
+        <h:link outcome="dashboard" value="Back to Dashboard" />
+    </h:form>
+</h:body>
+</html>
